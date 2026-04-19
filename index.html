@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranto • Futuristic Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<header>
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h2>Hello, I'm <span class="glow">Pranto</span></h2>
+    <h3 class="typing">Competitive Programmer • Developer • AI Explorer</h3>
+    <a href="cv.pdf" download class="btn">Download CV</a>
+  </div>
+  <div class="avatar">
+    <img src="profile.jpg" alt="profile">
+  </div>
+</section>
+
+<section id="about" class="fade">
+  <h2>About Me</h2>
+  <div class="card">
+   <p>
+  I'm <b>Pranto</b>, a dedicated <b>Computer Science and Engineering</b> student from Bangladesh. I am a problem solver at heart, currently honing my skills in the intersection of software development and data-driven innovation.
+</p>
+<br>
+<p>
+  💻 <b>Academic & Tech:</b> Pursuing my CSE degree with a focus on building a strong foundation in algorithms, system design, and modern web architectures.<br>
+  🚀 <b>Competitive Programming:</b> Passionate about solving complex problems using C++ and Java, constantly striving for optimized and efficient solutions.<br>
+  📊 <b>Future Data Scientist:</b> Deeply interested in <b>Data Science</b> and Machine Learning. I love exploring patterns in data and am working towards building intelligent systems that can make an impact.
+</p>
+<br>
+<p>
+  My ultimate goal is to bridge the gap between <b>Software Engineering</b> and <b>Data Science</b> to create impactful tech products for the global community.
+</p>
+  </div>
+</section>
+
+<section id="skills" class="fade">
+  <h2>Skills</h2>
+  <div class="card">
+    <h3>Programming</h3>
+    <div class="skill">C++<div class="bar"><div style="width:85%"></div></div></div>
+    <div class="skill">Java<div class="bar"><div style="width:75%"></div></div></div>
+    <div class="skill">C<div class="bar"><div style="width:70%"></div></div></div>
+    <div class="skill">Python<div class="bar"><div style="width:80%"></div></div></div>
+
+    <h3 style="margin-top:20px;">Web Development</h3>
+    <div class="skill">HTML<div class="bar"><div style="width:90%"></div></div></div>
+    <div class="skill">CSS<div class="bar"><div style="width:85%"></div></div></div>
+    <div class="skill">JavaScript<div class="bar"><div style="width:80%"></div></div></div>
+
+    <h3 style="margin-top:20px;">Other Skills</h3>
+    <div class="skill">Problem Solving<div class="bar"><div style="width:90%"></div></div></div>
+    <div class="skill">Git & GitHub<div class="bar"><div style="width:75%"></div></div></div>
+    <div class="skill">Video Annotation<div class="bar"><div style="width:70%"></div></div></div>
+  </div>
+</section>
+
+<section id="projects" class="fade">
+  <h2>Projects</h2>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="proj-img"></div>
+      <div class="proj-content">
+        <h3>AI Tool</h3>
+        <p>Automation system using AI.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="proj-img"></div>
+      <div class="proj-content">
+        <h3>Portfolio</h3>
+        <p>Futuristic personal website.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="proj-img"></div>
+      <div class="proj-content">
+        <h3>CP Toolkit</h3>
+        <p>Competitive programming templates.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="proj-img"></div>
+      <div class="proj-content">
+        <h3>Resume Builder</h3>
+        <p>Dynamic resume generator.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="proj-img"></div>
+      <div class="proj-content">
+        <h3>AI Chatbot</h3>
+        <p>Conversational assistant system.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="proj-img"></div>
+      <div class="proj-content">
+        <h3>Cloud Dashboard</h3>
+        <p>Cloud-based analytics system.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="fade">
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <div class="card contact-info">
+      <h3>Let's Connect ⚡</h3>
+      <p>Have an idea, project, or just want to say hi? Drop a message.</p>
+      <div class="info-item">📧 prantomridha027@gmail.com</div>
+      <div class="info-item">🌐 github.com/pranto</div>
+      <div class="info-item">💼 linkedin.com/in/pranto</div>
+    </div>
+
+    <div class="card contact-card">
+      <form id="contactForm" class="contact-form futuristic">
+        <div class="row">
+          <div class="field">
+            <input type="text" required>
+            <label>Your Name</label>
+          </div>
+          <div class="field">
+            <input type="email" required>
+            <label>Your Email</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <input type="text" required>
+          <label>Subject</label>
+        </div>
+
+        <div class="field">
+          <textarea rows="5" required></textarea>
+          <label>Your Message</label>
+        </div>
+
+        <button type="submit" class="btn send-btn">🚀 Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+ <p>Designed & Coded with 💻 by Pranto</p>
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
